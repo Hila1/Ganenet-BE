@@ -1,0 +1,2 @@
+"""Ganenet backend application."""
+
